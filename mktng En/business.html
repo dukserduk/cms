@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Charlie Studio | Business Films</title>
+    <meta name="description" content="Short films and visual stories for companies, brands, products, events, and digital campaigns." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container nav">
+        <a class="brand" href="index.html" aria-label="Charlie Studio home page">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" fill="#fff"/><path d="M18 22V15.5C18 7.5 24.3 2 32 2s14 5.5 14 13.5V22H18Z" fill="#111"/><path d="M13 21h38a3 3 0 0 1 0 6H13a3 3 0 0 1 0-6Z" fill="#111"/><path d="m23 34 8-2 1 4-8 2-1-4Zm18 0-8-2-1 4 8 2 1-4Z" fill="#111"/><path d="m30 34 2-2 2 2-2 2-2-2Z" fill="#111"/></svg></span>
+          <span>Charlie Studio</span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="index.html#proof">Portfolio</a>
+          <a href="index.html#packages" aria-current="page">Services &amp; Packages</a>
+          <a href="index.html#industries">Industries</a>
+          <a href="index.html#process">Process</a>
+        </nav>
+        <a class="button button-primary" href="#contact">Book a Free Video Strategy Call</a>
+      </div>
+    </header>
+
+    <main>
+      <section id="features" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Short films and visual stories for businesses.</h2>
+          </div>
+          <div class="feature-intro">
+            <p>Charlie Kino helps businesses tell their stories through film. Instead of generic videos, we create cohesive short films that capture your brand's atmosphere, personality, and what makes you different.</p>
+            <p>We film, edit, and, when needed, enhance the footage with AI. The result is a polished blend of real video and contemporary generative imagery, carefully crafted to evoke the right mood.</p>
+            <p><strong>Perfect for:</strong></p>
+            <ul>
+              <li>Company or product presentations</li>
+              <li>Brand and "About Us" stories</li>
+              <li>Promotional and brand videos</li>
+              <li>Website and social media content</li>
+              <li>Event and launch videos</li>
+            </ul>
+            <p>We begin by understanding the goal: what your audience should hear and how they should feel afterward. Filming, editing, color, and pacing are all tailored to your style.</p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card"><div class="icon">01</div><h3>Purposeful Filming</h3><p>We plan every shot and the video's pacing so it communicates your brand clearly and effectively.</p></article>
+            <article class="feature-card"><div class="icon">02</div><h3>Individual Style</h3><p>We build a visual language that reflects your business and resonates with your audience.</p></article>
+            <article class="feature-card"><div class="icon">03</div><h3>Premium Post-Production</h3><p>Our final editing and color grading give every video a polished, professional finish.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section footer">
+        <div class="container footer-inner">
+          <div><div class="brand"><span class="brand-mark" aria-hidden="true"></span><span>Charlie Studio</span></div><h2>Want to Learn More?</h2></div>
+          <form id="contact" class="contact-form" action="https://formsubmit.co/info@makememovie.org" method="POST" enctype="multipart/form-data">
+            <input type="hidden" name="_subject" value="Charlie Studio business inquiry" />
+            <p class="contact-caption">Leave your details and we will get in touch to discuss your idea.</p>
+            <label class="contact-field"><span>Name</span><input type="text" name="name" autocomplete="name" required /></label>
+            <label class="contact-field"><span>Phone</span><input type="tel" name="phone" autocomplete="tel" required /></label>
+            <label class="contact-field contact-field-wide"><span>Email</span><input type="email" name="email" autocomplete="email" required /></label>
+            <label class="contact-field contact-field-wide"><span>Attach a File <small>(optional)</small></span><input type="file" name="attachment" /></label>
+            <button class="button button-primary contact-submit" type="submit">Submit</button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
